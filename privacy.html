@@ -140,7 +140,7 @@
     width: 100%;
     border-collapse: collapse;
     font-size: 14px;
-    min-width: 560px;
+    min-width: 660px;
   }
   th, td {
     text-align: left;
@@ -159,8 +159,9 @@
   }
   tr:last-child td { border-bottom: none; }
 
-  /* 第一列是短标签，别被挤成两行 */
+  /* 第一列是短标签，别被挤成两行；第二列给个下限，否则会被压成竖排 */
   th:first-child, td:first-child { white-space: nowrap; }
+  th:nth-child(2), td:nth-child(2) { min-width: 158px; }
 
   .callout {
     margin: 18px 0;
