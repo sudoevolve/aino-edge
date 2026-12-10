@@ -159,6 +159,9 @@
   }
   tr:last-child td { border-bottom: none; }
 
+  /* 第一列是短标签，别被挤成两行 */
+  th:first-child, td:first-child { white-space: nowrap; }
+
   .callout {
     margin: 18px 0;
     padding: 14px 16px;
